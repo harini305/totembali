@@ -1,0 +1,55 @@
+/* TOTEM Bali — design tokens (one place). Theme: "Plaster, bark & arches". */
+:root {
+  /* colour: from the logo + Elementor kit, and the house itself */
+  --terracotta: #a64c3a;       /* logo, header, footer, primary action */
+  --terracotta-deep: #8c3d2e;  /* hover */
+  --bark: #6b3125;             /* deep fields */
+  --bark-deep: #4a2119;
+  --blush: #f3d2bf;            /* tinted fields */
+  --blush-soft: #f8e4d8;
+  --plaster: #f2eeea;          /* reading ground: low-chroma lime-plaster stone */
+  --paper: #fbf9f7;            /* slip / cards (one tone step up) */
+  --ink: #2b1813;
+  --muted: #6a544b;
+  --clay: #d19d7f;
+  --tide: #24535b;             /* Balangan sea: surf chapter only */
+  --on-dark: #fbf8f6;
+  --on-dark-soft: #f3d2bf;
+
+  /* type: both faces come from the logo */
+  --font-head: var(--font-della), "Della Respira", Georgia, serif;
+  --font-body: var(--font-roboto-c), "Roboto Condensed", "Arial Narrow", sans-serif;
+  --fs-h1: clamp(38px, 2.4vw + 20px, 56px);
+  --fs-h2: clamp(30px, 1.25vw + 20px, 40px);
+  --fs-h3: clamp(24px, 0.5vw + 19px, 28px);
+  --fs-lead: clamp(17px, 0.3vw + 15px, 20px);
+  --fs-h4: clamp(19px, 0.25vw + 17.5px, 21px);
+  --fs-ui: 16px;
+  --fs-body: clamp(16px, 0.2vw + 15px, 18px);
+  --fs-small: 14px;
+  --fs-nav: 16px;
+  --lh-body: 1.58;
+
+  /* layout */
+  --header-h: 84px;
+  --footer-h: 109px; /* real desktop footer height; FooterFit re-measures it at runtime */
+  --section-gap: 32px;
+  --gutter: clamp(16px, 4vw, 56px);
+  --container: 1320px;
+  --radius: 2px;
+  --arch: 999px 999px var(--radius) var(--radius);
+
+  /* motion: curves from the `animate` skill tables */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --t-press: 120ms;
+  --t-hover: 200ms;
+}
+
+@media (max-width: 1100px) {
+  :root { --footer-h: 150px; } /* footer links wrap onto their own row here */
+}
+@media (max-width: 1023px) {
+  :root { --header-h: 68px; }
+}

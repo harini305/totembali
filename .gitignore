@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.vercel
+.env*
+!.env.example
+.taste-skill
+npm-debug.log*
+# audit, backups and working files never go to the repo
+docs/
+design-backups/

@@ -1,0 +1,416 @@
+[
+ {
+  "id": "surf-yoga-retreat",
+  "title": "Surf & yoga retreat",
+  "items": [
+   {
+    "q": "What time is check-in and check-out?",
+    "a": [
+     {
+      "type": "li",
+      "text": "Check-in : from 2PM"
+     },
+     {
+      "type": "li",
+      "text": "Check-out : until 11 AM"
+     }
+    ]
+   },
+   {
+    "q": "Can I check in or check out on a day other than Monday?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Regrettably, we exclusively offer stays that run from Monday to Monday. This setup ensures that all guests arrive and depart on the same day, which helps to create a distinct sense of camaraderie. You only have to make introductions once, allowing for deeper connections, and by the week’s end, it feels like everyone has become a close-knit group."
+     }
+    ]
+   },
+   {
+    "q": "Can I stay for less than a week?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Unfortunately, our Surf and Yoga retreats are scheduled from monday to monday only, and we don’t provide options for shorter stays. This setup means that all guests begin and end their stay on the same day, fostering a cohesive atmosphere."
+     }
+    ]
+   },
+   {
+    "q": "Do the shared rooms mix men and women?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Yes, the shared rooms are mixed. We can’t promise accommodation separated by gender, unless you book a private room. But we will do our best to achieve it."
+     }
+    ]
+   },
+   {
+    "q": "Can I stay longer than a week?",
+    "a": [
+     {
+      "type": "p",
+      "text": "To get the most accurate answer, please contact us directly at totembalangan@gmail.com. Depending on upcoming bookings and availability, we will be able to provide you with more information."
+     }
+    ]
+   },
+   {
+    "q": "What if I prefer not to share a room with someone I don’t know?",
+    "a": [
+     {
+      "type": "p",
+      "text": "We understand that sharing a room and bathroom with someone you don’t know can be challenging. Therefore, we offer an alternative: you can choose to book a private room to ensure your privacy. However, please note that opting for a private room will affect the final price of your stay. During the booking process, be sure to select the “private room” option."
+     }
+    ]
+   },
+   {
+    "q": "Is it a problem if I skip some surfing or yoga sessions? Do I need to attend every activity?",
+    "a": [
+     {
+      "type": "p",
+      "text": "The activities are designed for your enjoyment, so if you choose to miss some, that’s completely okay!"
+     }
+    ]
+   },
+   {
+    "q": "Are the surf and yoga lessons taught in English?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Yes, English will be the official language of your stay, as our partners may not speak your native language."
+     }
+    ]
+   },
+   {
+    "q": "Is it a problem if my English isn't very good?",
+    "a": [
+     {
+      "type": "p",
+      "text": "If your English isn’t perfect, don’t worry—surfing and yoga are primarily taught through body language! However, knowing some basic vocabulary will be helpful."
+     }
+    ]
+   },
+   {
+    "q": "Can I use the shared kitchen for dinner?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Unfortunately, no, the kitchen is reserved for our staff to prepare breakfast and lunch for you. However, the area is full of great restaurants to explore in the evenings, so it would be a shame not to take advantage of them!"
+     }
+    ]
+   },
+   {
+    "q": "I'm vegetarian; is that an issue?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Not at all; our breakfasts and lunches include vegetarian options."
+     }
+    ]
+   },
+   {
+    "q": "When is the massage scheduled?",
+    "a": [
+     {
+      "type": "p",
+      "text": "You should let us know the day and time that works best for you, taking into account our partner’s schedule and avoiding yoga and surf class times. Upon your arrival, our staff will discuss your availability and preferences to arrange for the massage therapist’s visit."
+     }
+    ]
+   },
+   {
+    "q": "I've never tried surfing before; are you open to beginners?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Of course, all levels are welcome. Our surf partner also provides support tailored to your skill level, whether you’re a beginner or intermediate."
+     }
+    ]
+   },
+   {
+    "q": "I’ve never practiced yoga before; are you open to beginners?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Absolutely, our certified yoga instructors can accommodate all levels and provide appropriate adjustments based on your level of practice."
+     }
+    ]
+   },
+   {
+    "q": "What is the minimum and maximum number of participants for a one-week retreat?",
+    "a": [
+     {
+      "type": "p",
+      "text": "We start our Surf and Yoga retreats with a minimum of 5 participants and can accommodate up to 10. If there are fewer than 5 participants, we unfortunately have to cancel due to insufficient numbers."
+     }
+    ]
+   },
+   {
+    "q": "Are surf lessons always scheduled in the morning?",
+    "a": [
+     {
+      "type": "p",
+      "text": "No, the daily schedule on our site is for reference only. Depending on tide times, surfing may be scheduled for either the morning or afternoon. If surfing is planned for the afternoon, the yoga class will take place in the morning."
+     }
+    ]
+   },
+   {
+    "q": "Do you accept children?",
+    "a": [
+     {
+      "type": "p",
+      "text": "We accept teenagers from the age of 15, provided they are accompanied by their parents."
+     }
+    ]
+   },
+   {
+    "q": "Is it possible to store my suitcase before check-in and after check-out?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Of course, you can leave it in our storage."
+     }
+    ]
+   },
+   {
+    "q": "Is travel insurance necessary?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Due to the high medical costs in Indonesia, we strongly recommend obtaining travel insurance for your stay. Additionally, minor surf injuries are not uncommon, so it’s better to be prepared than to face unexpected issues."
+     }
+    ]
+   },
+   {
+    "q": "What if the surf conditions aren’t favorable?",
+    "a": [
+     {
+      "type": "p",
+      "text": "It’s important to note that wave conditions and sizes shift daily due to factors like swell, wind, and weather. While we can’t guarantee specific wave characteristics, we do promise to take you to the spot that seems most enjoyable each day. Please note that it’s incredibly uncommon for conditions to stop us from surfing in South Bali (but it can happen sometimes). If we ever face that situation, we’ll do our best to make up for it with an extra surf session the following day so you don’t miss out."
+     }
+    ]
+   },
+   {
+    "q": "I'm afraid of snakes and spiders... Is this the right stay for me?",
+    "a": [
+     {
+      "type": "p",
+      "text": "If you’re afraid of snakes and spiders, it’s important to know that Bali, like many tropical regions, is home to a variety of wildlife, including snakes and spiders. However, these animals are rarely encountered in tourist areas or well-maintained properties. While it’s still possible to come across them occasionally, our staff takes measures to minimize such encounters and ensure a safe and comfortable environment for all guests."
+     }
+    ]
+   },
+   {
+    "q": "What yoga equipment is provided?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Everything you need for your yoga practice will be provided: mats, bolsters, blocks, and straps. No need to bring your own mat unless you prefer to 🙂"
+     }
+    ]
+   },
+   {
+    "q": "What is the best time to visit Bali?",
+    "a": [
+     {
+      "type": "p",
+      "text": "The best time to visit Bali is generally during the dry season, which runs from April to October. This period is characterized by sunny weather, relatively low humidity, and pleasant temperatures around 30°C. The peak months, July and August, attract the most tourists, while the shoulder seasons from April to June and September to October offer a more tranquil experience with fewer crowds. The rainy season, from November to March, has similar temperatures but higher humidity and frequent rainfall, though it has the advantage of being less crowded."
+     }
+    ]
+   },
+   {
+    "q": "Can I get the photos and videos from my surfing session?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Yes, it is possible, for an additional fee directly to our partner surf school. We are not responsible for the receipt of your videos, only for the on-screen analysis of your session."
+     }
+    ]
+   },
+   {
+    "q": "What is the additional cost to film my surfing session with a drone?",
+    "a": [
+     {
+      "type": "p",
+      "text": "If you would like your surfing session to be filmed with a drone, please let us know in advance, and we will arrange for a drone pilot. The video files will be charged as an additional cost of XXX IDR."
+     }
+    ]
+   },
+   {
+    "q": "What should I pack in my suitcase?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Traveling light during your stay in Bali is the best idea you can have. However, here are some essentials for your trip:"
+     },
+     {
+      "type": "li",
+      "text": "A swimsuit that stays secure in the water during your surf session"
+     },
+     {
+      "type": "li",
+      "text": "A lightweight yoga outfit (it’s warm in Indonesia)"
+     },
+     {
+      "type": "li",
+      "text": "Your reusable water bottle"
+     },
+     {
+      "type": "li",
+      "text": "Sunscreen (preferably reef-safe to protect the coral reefs)"
+     },
+     {
+      "type": "li",
+      "text": "Sunglasses"
+     },
+     {
+      "type": "li",
+      "text": "A rain jacket (if you’re visiting during the rainy season)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "room-only",
+  "title": "Room only",
+  "items": [
+   {
+    "q": "What time is check-in and check-out?",
+    "a": [
+     {
+      "type": "li",
+      "text": "Check-in : from 2PM"
+     },
+     {
+      "type": "li",
+      "text": "Check-out : until 11AM"
+     }
+    ]
+   },
+   {
+    "q": "Can I use the shared kitchen for dinner?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Unfortunately, no, the kitchen is reserved for our staff to prepare breakfast and lunch for you. However, the area is full of great restaurants to explore in the evenings, so it would be a shame not to take advantage of them!"
+     }
+    ]
+   },
+   {
+    "q": "I'm vegetarian; is that an issue?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Not at all; our breakfasts and lunches include vegetarian options."
+     }
+    ]
+   },
+   {
+    "q": "Do you accept children?",
+    "a": [
+     {
+      "type": "p",
+      "text": "We accept teenagers from the age of 14, provided they are accompanied by their parents."
+     }
+    ]
+   },
+   {
+    "q": "Is it possible to store my suitcase before check-in and after check-out?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Of course, you can leave it in our storage."
+     }
+    ]
+   },
+   {
+    "q": "I'm afraid of snakes and spiders... Is this the right stay for me?",
+    "a": [
+     {
+      "type": "p",
+      "text": "If you’re afraid of snakes and spiders, it’s important to know that Bali, like many tropical regions, is home to a variety of wildlife, including snakes and spiders. However, these animals are rarely encountered in tourist areas or well-maintained properties. While it’s still possible to come across them occasionally, our staff takes measures to minimize such encounters and ensure a safe and comfortable environment for all guests."
+     }
+    ]
+   },
+   {
+    "q": "What yoga equipment is provided?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Everything you need for your yoga practice will be provided: mats, bolsters, blocks, and straps. No need to bring your own mat unless you prefer to 🙂"
+     }
+    ]
+   },
+   {
+    "q": "What is the best time to visit Bali?",
+    "a": [
+     {
+      "type": "p",
+      "text": "The best time to visit Bali is generally during the dry season, which runs from April to October. This period is characterized by sunny weather, relatively low humidity, and pleasant temperatures around 30°C. The peak months, July and August, attract the most tourists, while the shoulder seasons from April to June and September to October offer a more tranquil experience with fewer crowds. The rainy season, from November to March, has similar temperatures but higher humidity and frequent rainfall, though it has the advantage of being less crowded."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "private-hire",
+  "title": "Private hire",
+  "items": [
+   {
+    "q": "What time is check-in and check-out?",
+    "a": [
+     {
+      "type": "li",
+      "text": "Check-in : from 2PM"
+     },
+     {
+      "type": "li",
+      "text": "Check-out : until 11AM"
+     }
+    ]
+   },
+   {
+    "q": "Do you accept children?",
+    "a": [
+     {
+      "type": "p",
+      "text": "We accept teenagers from the age of 14, provided they are accompanied by their parents."
+     }
+    ]
+   },
+   {
+    "q": "Is it possible to store my suitcase before check-in and after check-out?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Of course, you can leave it in our storage."
+     }
+    ]
+   },
+   {
+    "q": "I'm afraid of snakes and spiders... Is this the right stay for me?",
+    "a": [
+     {
+      "type": "p",
+      "text": "If you’re afraid of snakes and spiders, it’s important to know that Bali, like many tropical regions, is home to a variety of wildlife, including snakes and spiders. However, these animals are rarely encountered in tourist areas or well-maintained properties. While it’s still possible to come across them occasionally, our staff takes measures to minimize such encounters and ensure a safe and comfortable environment for all guests."
+     }
+    ]
+   },
+   {
+    "q": "What yoga equipment is provided?",
+    "a": [
+     {
+      "type": "p",
+      "text": "Everything you need for your yoga practice will be provided: mats, bolsters, blocks, and straps. No need to bring your own mat unless you prefer to 🙂"
+     }
+    ]
+   },
+   {
+    "q": "What is the best time to visit Bali?",
+    "a": [
+     {
+      "type": "p",
+      "text": "The best time to visit Bali is generally during the dry season, which runs from April to October. This period is characterized by sunny weather, relatively low humidity, and pleasant temperatures around 30°C. The peak months, July and August, attract the most tourists, while the shoulder seasons from April to June and September to October offer a more tranquil experience with fewer crowds. The rainy season, from November to March, has similar temperatures but higher humidity and frequent rainfall, though it has the advantage of being less crowded."
+     }
+    ]
+   }
+  ]
+ }
+]

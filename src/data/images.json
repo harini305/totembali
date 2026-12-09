@@ -1,0 +1,182 @@
+{
+ "hero-pool": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "hero-shala": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "hero-beach": {
+  "w": 1600,
+  "h": 1066,
+  "small": true
+ },
+ "hero-room": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "yoga-triangle": {
+  "w": 1200,
+  "h": 1800,
+  "small": true
+ },
+ "shala-stretch": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "shala-headstand": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "room-twin-arch": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "pool-garden": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "food-wrap": {
+  "w": 1024,
+  "h": 768,
+  "small": true
+ },
+ "food-pancakes": {
+  "w": 1024,
+  "h": 768,
+  "small": true
+ },
+ "food-bruschetta": {
+  "w": 1024,
+  "h": 768,
+  "small": true
+ },
+ "aka-surf": {
+  "w": 1000,
+  "h": 1000,
+  "small": true
+ },
+ "lunch-table": {
+  "w": 1600,
+  "h": 1060,
+  "small": true
+ },
+ "shala-updog": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "sunset-cliffs": {
+  "w": 1920,
+  "h": 1440,
+  "small": true
+ },
+ "room-arches": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "room-round-window": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "kitchen-dining": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "lounge-bench": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "bathroom": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "terrace": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "drone": {
+  "w": 1600,
+  "h": 900,
+  "small": true
+ },
+ "cliff-bay": {
+  "w": 1920,
+  "h": 1440,
+  "small": true
+ },
+ "shala-mat": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "mat-roll": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "dining-pool": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "room-twin-balcony": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "room-twin-plates": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "room-wardrobe": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "room-arch-door": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ },
+ "elen": {
+  "w": 1200,
+  "h": 1800,
+  "small": true
+ },
+ "pin": {
+  "w": 1600,
+  "h": 1060,
+  "small": true
+ },
+ "sugi": {
+  "w": 1200,
+  "h": 1600,
+  "small": true
+ },
+ "bryan": {
+  "w": 1200,
+  "h": 1500,
+  "small": true
+ },
+ "balcony-talk": {
+  "w": 1600,
+  "h": 1067,
+  "small": true
+ }
+}
